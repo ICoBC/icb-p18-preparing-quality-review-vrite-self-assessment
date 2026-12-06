@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="340" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img">
+  <title>Gap heatmap for a sample programme</title>
+  <desc>A grid with five rows, one per pillar, and four columns for maturity levels 1 to 4. A navy marker shows the current level of each pillar in a sample programme. Value is at level 3, Rigor at level 2, Inclusion at level 1, Trust at level 3 and Evidence at level 2. Values are illustrative.</desc>
+  <rect x="0" y="0" width="800" height="340" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <text x="440" y="24">Maturity level (illustrative scores)</text>
+    <text x="260" y="52">1 Informal</text><text x="400" y="52">2 Defined</text><text x="540" y="52">3 Managed</text><text x="680" y="52">4 Improving</text>
+    <text x="90" y="92" text-anchor="middle">Value</text>
+    <text x="90" y="147">Rigor</text>
+    <text x="90" y="202">Inclusion</text>
+    <text x="90" y="257">Trust</text>
+    <text x="90" y="312">Evidence</text>
+    <g stroke="#D8E2E9" stroke-width="2" fill="#F1F5F8">
+      <rect x="190" y="68" width="130" height="40" rx="6"/><rect x="330" y="68" width="130" height="40" rx="6"/><rect x="470" y="68" width="130" height="40" rx="6"/><rect x="610" y="68" width="130" height="40" rx="6"/>
+      <rect x="190" y="123" width="130" height="40" rx="6"/><rect x="330" y="123" width="130" height="40" rx="6"/><rect x="470" y="123" width="130" height="40" rx="6"/><rect x="610" y="123" width="130" height="40" rx="6"/>
+      <rect x="190" y="178" width="130" height="40" rx="6"/><rect x="330" y="178" width="130" height="40" rx="6"/><rect x="470" y="178" width="130" height="40" rx="6"/><rect x="610" y="178" width="130" height="40" rx="6"/>
+      <rect x="190" y="233" width="130" height="40" rx="6"/><rect x="330" y="233" width="130" height="40" rx="6"/><rect x="470" y="233" width="130" height="40" rx="6"/><rect x="610" y="233" width="130" height="40" rx="6"/>
+      <rect x="190" y="288" width="130" height="40" rx="6"/><rect x="330" y="288" width="130" height="40" rx="6"/><rect x="470" y="288" width="130" height="40" rx="6"/><rect x="610" y="288" width="130" height="40" rx="6"/>
+    </g>
+    <rect x="470" y="68" width="130" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="535" y="93">Level 3</text>
+    <rect x="330" y="123" width="130" height="40" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="395" y="148">Level 2</text>
+    <rect x="190" y="178" width="130" height="40" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="255" y="203">Level 1</text>
+    <rect x="470" y="233" width="130" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/><text x="535" y="258">Level 3</text>
+    <rect x="330" y="288" width="130" height="40" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/><text x="395" y="313">Level 2</text>
+  </g>
+</svg>

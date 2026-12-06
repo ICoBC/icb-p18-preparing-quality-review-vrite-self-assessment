@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img">
+  <title>From claim to answer in the review interview</title>
+  <desc>Four boxes in a row joined by arrows: Claim in the application, Evidence ID in the index, Spoken answer, Follow-up question. A navy circle labelled Reviewer sits below the last two boxes.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <rect x="20" y="50" width="160" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="100" y="90">Claim in the</text><text x="100" y="110">application</text>
+    <rect x="215" y="50" width="160" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="295" y="90">Evidence ID</text><text x="295" y="110">in the index</text>
+    <rect x="410" y="50" width="160" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="490" y="90">Clear spoken</text><text x="490" y="110">answer</text>
+    <rect x="605" y="50" width="160" height="90" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="685" y="90">Follow-up</text><text x="685" y="110">question</text>
+    <path d="M180 95 L215 95 M375 95 L410 95 M570 95 L605 95" stroke="#02375B" stroke-width="2" fill="none"/>
+    <circle cx="600" cy="240" r="40" fill="#02375B"/>
+    <text x="600" y="245" fill="#FFFFFF">Reviewer</text>
+    <path d="M572 200 A 50 50 0 0 1 628 200" stroke="#B1CF37" stroke-width="2" fill="none"/>
+    <path d="M645 225 A 50 50 0 0 1 645 265" stroke="#F78222" stroke-width="2" fill="none"/>
+    <path d="M555 265 A 50 50 0 0 1 555 225" stroke="#5DCAE7" stroke-width="2" fill="none"/>
+    <path d="M685 140 L685 175 L640 215" stroke="#4F6576" stroke-width="2" fill="none"/>
+    <text x="250" y="250" fill="#4F6576">Every answer points back to a record</text>
+  </g>
+</svg>

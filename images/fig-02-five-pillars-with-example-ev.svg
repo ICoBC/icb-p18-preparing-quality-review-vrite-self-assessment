@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img">
+  <title>Five pillars with example evidence</title>
+  <desc>Five columns, one per pillar: Value, Rigor, Inclusion, Trust and Evidence. Under each pillar is one example of evidence, such as employer consultation notes under Value and moderation records under Rigor.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <rect x="8" y="30" width="148" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="82" y="60">Value</text>
+    <rect x="167" y="30" width="148" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="241" y="60">Rigor</text>
+    <rect x="326" y="30" width="148" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="400" y="60">Inclusion</text>
+    <rect x="485" y="30" width="148" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+    <text x="559" y="60">Trust</text>
+    <rect x="644" y="30" width="148" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="718" y="60">Evidence</text>
+    <rect x="8" y="110" width="148" height="150" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="82" y="150">Employer</text><text x="82" y="170">consultation</text><text x="82" y="190">notes</text>
+    <rect x="167" y="110" width="148" height="150" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="241" y="150">Moderation</text><text x="241" y="170">records and</text><text x="241" y="190">marking guides</text>
+    <rect x="326" y="110" width="148" height="150" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="400" y="150">Accessibility</text><text x="400" y="170">review and</text><text x="400" y="190">adjustments log</text>
+    <rect x="485" y="110" width="148" height="150" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="559" y="150">Verification</text><text x="559" y="170">process and</text><text x="559" y="190">appeals record</text>
+    <rect x="644" y="110" width="148" height="150" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+    <text x="718" y="150">Completion</text><text x="718" y="170">data and</text><text x="718" y="190">improvement log</text>
+    <text x="400" y="300" fill="#4F6576">Example evidence under each working pillar label</text>
+  </g>
+</svg>

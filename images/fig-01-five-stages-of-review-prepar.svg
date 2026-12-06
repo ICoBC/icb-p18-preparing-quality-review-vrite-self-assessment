@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img">
+  <title>Five stages of review preparation</title>
+  <desc>A row of five labelled boxes joined by arrows: Understand the process, Gather evidence, Run the gap analysis, Plan improvements, Prepare for the interview. A navy circle below the row carries the label Global Quality Seal review.</desc>
+  <rect x="0" y="0" width="800" height="300" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">
+    <rect x="12" y="50" width="130" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="77" y="86">1. Understand</text><text x="77" y="106">the process</text>
+    <rect x="166" y="50" width="130" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="231" y="86">2. Gather</text><text x="231" y="106">evidence</text>
+    <rect x="320" y="50" width="130" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="385" y="86">3. Run the</text><text x="385" y="106">gap analysis</text>
+    <rect x="474" y="50" width="130" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="539" y="86">4. Plan</text><text x="539" y="106">improvements</text>
+    <rect x="628" y="50" width="160" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="708" y="86">5. Prepare for</text><text x="708" y="106">the interview</text>
+    <path d="M142 90 L166 90 M296 90 L320 90 M450 90 L474 90 M604 90 L628 90" stroke="#02375B" stroke-width="2" fill="none"/>
+    <circle cx="400" cy="220" r="40" fill="#02375B"/>
+    <text x="400" y="216" fill="#FFFFFF">Seal</text><text x="400" y="236" fill="#FFFFFF">review</text>
+    <path d="M372 180 A 50 50 0 0 1 428 180" stroke="#B1CF37" stroke-width="2" fill="none" transform="translate(0,-2)"/>
+    <path d="M445 205 A 50 50 0 0 1 445 245" stroke="#F78222" stroke-width="2" fill="none"/>
+    <path d="M355 245 A 50 50 0 0 1 355 205" stroke="#5DCAE7" stroke-width="2" fill="none"/>
+    <path d="M400 130 L400 168" stroke="#4F6576" stroke-width="2" fill="none"/>
+  </g>
+</svg>

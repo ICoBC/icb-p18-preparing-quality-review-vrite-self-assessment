@@ -29,5 +29,21 @@
     "Sources and further reading"
   ],
   "final_questions": 10,
-  "practice_questions": 19
+  "practice_questions": 19,
+  "certificate_validity_months": 12,
+  "counts_towards_pathways": [
+    {
+      "id": "PW06",
+      "title": "Quality and Accreditation Lead"
+    },
+    {
+      "id": "PW09",
+      "title": "ICoBC Lead Reviewer"
+    },
+    {
+      "id": "PW10",
+      "title": "ICoBC Accredited Partner"
+    }
+  ],
+  "pathway_credential": "https://academy.icobc.net/verifiable-credentials/"
 }
